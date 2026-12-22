@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.crdroid.themestore"
+    package="com.losp.themestore"
     android:sharedUserId="android.uid.system">
 
     <uses-permission android:name="android.permission.DELETE_PACKAGES" />
@@ -19,7 +19,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.SubSettingsBase">
 
-        <!-- Opened from crDroid Settings, which shares the system uid. -->
+        <!-- Opened from LOSP Settings, which shares the system uid. -->
         <activity
             android:name=".fonts.FontPickerActivity"
             android:label="@string/themestore_font_title"

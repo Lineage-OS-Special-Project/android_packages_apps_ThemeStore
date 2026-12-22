@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <permissions>
-    <privapp-permissions package="com.crdroid.themestore">
+    <privapp-permissions package="com.losp.themestore">
         <permission name="android.permission.DELETE_PACKAGES" />
         <permission name="android.permission.INSTALL_PACKAGES" />
         <permission name="android.permission.UPDATE_FONTS" />

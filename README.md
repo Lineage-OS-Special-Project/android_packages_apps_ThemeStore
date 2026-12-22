@@ -1,6 +1,6 @@
 <img src="./ic_launcher.svg" width="48" alt="Theme Store icon"> Theme Store
 =========
-Theme Store by crDroid Team brings fonts, emoji, clocks and system styles together in one place,
+Theme Store for LOSP, originally developed by the crDroid Team, brings fonts, emoji, clocks and system styles together in one place,
 built with Material 3 Expressive.
 
 Most styles come from the [crDroid Theme Repository][1], so new ones arrive without a system
@@ -26,9 +26,9 @@ installed style can be removed by touching and holding it.
 
 Building
 ---------
-Theme Store is built as part of crDroid with `Android.bp`. It is a privileged system app
-(`com.crdroid.themestore`), signed with the platform key, and is opened from crDroid Settings.
-It installs styles as runtime resource overlays and needs crDroid's framework support to apply
+Theme Store is built as part of LOSP with `Android.bp`. It is a privileged system app
+(`com.losp.themestore`), signed with the platform key, and is opened from LOSP Settings.
+It installs styles as runtime resource overlays and needs LOSP's framework support to apply
 them.
 
 To add content, see the [crDroid Theme Repository][1].
